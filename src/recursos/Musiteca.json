@@ -1,0 +1,63 @@
+{
+  "Artistas": [
+    {
+      "Nombre": "Bad Bunny",
+      "Tipo": "Solista",
+      "Pais": "Puerto Rico",
+      "Foto": "badbunny.png",
+      "Canciones": [
+        {
+          "Titulo": "Callaita",
+          "Archivo": "badbunny/callaita.mp3",
+          "Letra": "callaita.txt"
+        },
+        {
+          "Titulo": "Titi me preguntó",
+          "Archivo": "badbunny/titi.mp3",
+          "Letra": "titi.txt"
+        }
+      ]
+    },
+    {
+      "Nombre": "Feid",
+      "Tipo": "Solista",
+      "Pais": "Colombia",
+      "Foto": "feid.png",
+      "Canciones": [
+        {
+          "Titulo": "Amor de mi vida",
+          "Archivo": "feid/amor.mp3",
+          "Letra": "amor.txt"
+        },
+        {
+          "Titulo": "La Pasamos cabrón",
+          "Archivo": "feid/pasamos.mp3",
+          "Letra": "pasamos.txt"
+        },
+        {
+          "Titulo": "Si tú supieras",
+          "Archivo": "feid/supieras.mp3",
+          "Letra": "supieras.txt"
+        }
+      ]
+    },
+    {
+      "Nombre": "Karol G",
+      "Tipo": "Solista",
+      "Pais": "Colombia",
+      "Foto": "karolg.png",
+      "Canciones": [
+        {
+          "Titulo": "Bichota",
+          "Archivo": "karolg/bichota.mp3",
+          "Letra": "bichota.txt"
+        },
+        {
+          "Titulo": "Sejodioto",
+          "Archivo": "karolg/sejodioto.mp3",
+          "Letra": "sejodioto.txt"
+        }
+      ]
+    }
+  ]
+}
